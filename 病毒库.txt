@@ -5,6 +5,7 @@ com.lockgen.template.app
 com.example.chuimou
 io.shencha.gj
 Fuck.Gao
+com.example.apr
 com.Mixo.XiaoBao
 com.synb666
 com.sssp
