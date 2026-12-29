@@ -22,4 +22,3 @@ com.shfhgd.sdgfgxaj
 com.cange.wd
 com.huahai.focus
 com.i4e4bb461cf92b49b
-com.doubao.shield
