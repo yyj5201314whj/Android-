@@ -1,1 +1,2 @@
 https://t.me/socks?server=82.152.18.233&port=1080&user=u_LUQFZJHBRYea&pass=bJsIm3yr3PVRgz0Uk9MjapO4j34ufM2C
+https://t.me/proxy?server=47.245.124.58&port=5001&secret=01eea56cbf1c90d97dc29e6225185c9f00387165726c6a767a6173646670
