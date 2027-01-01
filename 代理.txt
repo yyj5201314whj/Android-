@@ -9,8 +9,8 @@ https://t.me/proxy?server=94.249.178.169&port=443&secret=ee219260418ee5ffde14bc9
 https://t.me/proxy?server=194.36.145.42&port=443&secret=eecc9647406652e900f1a6daa7a5bd95
 https://t.me/proxy?server=178.18.158.249&port=443&secret=ee950e4dba03365b0cfc8dde31b6a7d9
 https://t.me/proxy?server=37.59.113.130&port=443&secret=ee964863525caa420d866f8b88685d6b
-https://t.me/proxy?server=ee88.yuyan.one&port=29695&secret=eea265dfc97efa84652955c5c6fba724727777772e6d6963726f736f66742e636f6d
-https://t.me/proxy?server=ee88.yuyan.one&port=20105&secret=eea265dfc97efa84652955c5c6fba724727777772e6d6963726f736f66742e636f6d
-https://t.me/proxy?server=ee88.yuyan.one&port=11799&secret=eea265dfc97efa84652955c5c6fba724727777772e6d6963726f736f66742e636f6d
-https://t.me/proxy?server=ee88.yuyan.one&port=24500&secret=eea265dfc97efa84652955c5c6fba724727777772e6d6963726f736f66742e636f6d
-https://t.me/proxy?server=ee88.yuyan.one&port=11450&secret=eea265dfc97efa84652955c5c6fba724727777772e6d6963726f736f66742e636f6d
+https://t.me/proxy?server=888.yuyan.one&port=28109&secret=eed7f63ccc1519df8129c841b9e9f5afcb7777772e6d6963726f736f66742e636f6d
+https://t.me/proxy?server=888.yuyan.one&port=35627&secret=eed7f63ccc1519df8129c841b9e9f5afcb7777772e6d6963726f736f66742e636f6d
+https://t.me/proxy?server=888.yuyan.one&port=44713&secret=eed7f63ccc1519df8129c841b9e9f5afcb7777772e6d6963726f736f66742e636f6d
+https://t.me/proxy?server=888.yuyan.one&port=52183&secret=eed7f63ccc1519df8129c841b9e9f5afcb7777772e6d6963726f736f66742e636f6d
+https://t.me/proxy?server=888.yuyan.one&port=8445&secret=eed7f63ccc1519df8129c841b9e9f5afcb7777772e6d6963726f736f66742e636f6d
