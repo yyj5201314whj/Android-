@@ -26,3 +26,6 @@ com.my.newprodnt11451466669967892
 mio.terminal.deity
 appinventor.ai_rathiisarun.XrayScanner
 com.youbolly.example
+com.cjk
+fhch.pysys
+com.nm.Eiy
